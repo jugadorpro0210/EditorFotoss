@@ -1,0 +1,7 @@
+{
+  "name": "Mini Gemini: Editor de Imágenes y Asistente",
+  "description": "Una aplicación avanzada impulsada por Gemini para edición de imágenes con IA, asistente general con búsqueda en Google y un experto en la Liga MX.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
